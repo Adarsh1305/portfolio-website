@@ -64,7 +64,7 @@ const skillCategories = [
 ]
 
 const metrics = [
-  { label: "Years Experience", value: 3, suffix: "+" },
+  { label: "Years Experience", value: 4, suffix: "+" },
   { label: "Performance Boost", value: 40, suffix: "%" },
   { label: "Productivity Gain", value: 25, suffix: "%" },
   { label: "Projects Delivered", value: 15, suffix: "+" }

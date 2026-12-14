@@ -214,7 +214,7 @@ export function SkillsSection() {
         {/* Metrics */}
         <div className='grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-8 mb-16'>
           {[
-            { label: 'Years Experience', value: 3, suffix: '+' },
+            { label: 'Years Experience', value: 4, suffix: '+' },
             { label: 'Performance Boost', value: 45, suffix: '%' },
             { label: 'Productivity Gain', value: 60, suffix: '%' },
             { label: 'Projects Delivered', value: 15, suffix: '+' },
